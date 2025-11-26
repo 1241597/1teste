@@ -1,0 +1,50 @@
+Diga 2 vantagens dos sistemas de controlo de versões centralizados e descreva-as.
+   Vantagens:
+	Os membros da equipa têm visibilidade sobre o trabalho uns dos outros.
+	Os administradores conseguem acompanhar o progresso geral do projeto.
+	É mais simples de gerir do que sistemas baseados apenas em pastas locais.
+   Desvantagens:
+	Se o servidor ficar offline, o trabalho colaborativo fica interrompido.
+	Se o servidor avariar e não existirem backups, o histórico do projeto pode ser perdido.
+
+
+Quais os 3 componentes principais do git.
+	Working Directory, Staging Area e Repository.
+
+
+Diga o que é o merge, que tipos de merge conheces e descreva-os.
+	é uma operação fundamental de junção de 2 branches que reconcilia as várias
+alterações feitas numa coleção de ficheiros, Automático - é processado apenas pelo software e 
+Manual - é necessária ação do utilizador para perceber as mudanças a aplicar
+
+
+Diga qual o comando git para verificar os ficheiros adicionados que não estão como staged, e ficheiros que estão como staged.
+	git status
+
+
+Diga o que faz o git log --follow meu script.py.
+	Mostrar os commits que alteraram um ficheiro particular.
+
+
+
+
+Distribuído
+Vantagens:
+•Cada utilizador pode trabalhar offline, sem precisar de ligação ao servidor.
+•O sistema é mais rápido, pois muitas operações são locais.
+•Há redundância e segurança, já que cada cópia contém todo o histórico.
+•Fusão (merge) e colaboração entre programadores são mais eficientes.
+•O sistema é mais resistente a falhas, pois não depende de um único servidor central.
+Desvantagens:
+•Repositórios locais ocupam mais espaço, pois guardam todo o histórico.
+•Gestão de acessos e permissões pode ser mais complexa.
+•Pode ser difícil sincronizar versões se a equipa não seguir boas práticas.
+
+
+Para colocar como staged os ficheiros alterados - git add
+Comparar ficheiros alterados que estão na área de staging - git diff --staged 
+
+O que é um Pull Request?
+• Um Pull Request (PR) é um pedido para integrar
+alterações feitas numa branch noutra branch do
+repositório.
